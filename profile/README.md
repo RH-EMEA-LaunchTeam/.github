@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/orgs/RH-EMEA-LaunchTeam/repositories">
-    <img src="https://img.shields.io/badge/workshops-9-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Total workshops">
+    <img src="https://img.shields.io/badge/workshops-10-EE0000?style=for-the-badge&logo=redhat&logoColor=white" alt="Total workshops">
   </a>
 </p>
 
@@ -70,6 +70,11 @@
       <td><img src="https://img.shields.io/badge/custom%20metrics%20autoscaler-1A73E8?style=flat-square" alt="custom-metrics-autoscaler"> <img src="https://img.shields.io/badge/golang-1A73E8?style=flat-square" alt="golang"> <img src="https://img.shields.io/badge/keda-1A73E8?style=flat-square" alt="keda"> <img src="https://img.shields.io/badge/minecraft-1A73E8?style=flat-square" alt="minecraft"> <img src="https://img.shields.io/badge/openshift-EE0000?style=flat-square" alt="openshift"> <img src="https://img.shields.io/badge/workshop-8B5CF6?style=flat-square" alt="workshop"></td>
       <td align="center"><a href="https://github.com/demon86rm" title="demon86rm"><img src="https://avatars.githubusercontent.com/u/48250561?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="demon86rm"></a></td>
     </tr>
+    <tr>
+      <td><a href="https://github.com/RH-EMEA-LaunchTeam/workload-ops-model"><strong>Workload Ops Model</strong></a><br/><sub>Workload Operational Model: a capability-based, tool-agnostic maturity model and workshop tool for secure and fast software delivery</sub></td>
+      <td><sub><i>No topics set</i></sub></td>
+      <td align="center"><a href="https://github.com/mglantz" title="mglantz"><img src="https://avatars.githubusercontent.com/u/16682462?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="mglantz"></a> <a href="https://github.com/juanlu-sanz" title="juanlu-sanz"><img src="https://avatars.githubusercontent.com/u/1322888?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="juanlu-sanz"></a> <a href="https://github.com/xstasi" title="xstasi"><img src="https://avatars.githubusercontent.com/u/1745605?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="xstasi"></a> <a href="https://github.com/mophahr" title="mophahr"><img src="https://avatars.githubusercontent.com/u/3041902?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="mophahr"></a> <a href="https://github.com/renovate-bot" title="renovate-bot"><img src="https://avatars.githubusercontent.com/u/25180681?v=4&s=120" width="40" height="40" style="border-radius:50%" alt="renovate-bot"></a></td>
+    </tr>
   </tbody>
 </table>
 
@@ -96,4 +101,4 @@ Topics appear as labels in the table above. To add them to your repo:
 
 </details>
 
-<sub>Last updated: 2026-11-29 14:36 UTC · <a href="https://github.com/RH-EMEA-LaunchTeam/.github/actions">View workflow runs</a></sub>
+<sub>Last updated: 2026-11-30 17:29 UTC · <a href="https://github.com/RH-EMEA-LaunchTeam/.github/actions">View workflow runs</a></sub>
